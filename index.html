@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anshu Agarwal | Full-Stack & AI Developer Portfolio</title>
+    <meta name="description" content="Portfolio of Anshu Agarwal, a Computer Science & Engineering student, Full-Stack Developer, and AI App Builder featuring projects like Wartalap and AI-Mind Map Builder.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Custom Cursor Grid/Mesh BG -->
+    <div class="mesh-bg"></div>
+    <div class="glow-orb" id="glow-orb"></div>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <!-- Header Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">&lt;A&gt;</span>
+                <span class="logo-text">Anshu.</span>
+            </a>
+            <nav class="nav-links" id="nav-links">
+                <a href="#hero" class="nav-item active">Home</a>
+                <a href="#about" class="nav-item">About</a>
+                <a href="#skills" class="nav-item">Skills</a>
+                <a href="#projects" class="nav-item">Projects</a>
+                <a href="#timeline" class="nav-item">Timeline</a>
+                <a href="#certifications" class="nav-item">Certificates</a>
+                <a href="#contact" class="nav-item">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                    <i data-lucide="sun" class="sun-icon"></i>
+                    <i data-lucide="moon" class="moon-icon"></i>
+                </button>
+                <button class="mobile-menu-toggle" id="menu-toggle" aria-label="Toggle Mobile Menu">
+                    <i data-lucide="menu" class="menu-icon"></i>
+                    <i data-lucide="x" class="close-icon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="#hero" class="mobile-nav-item">Home</a>
+        <a href="#about" class="mobile-nav-item">About</a>
+        <a href="#skills" class="mobile-nav-item">Skills</a>
+        <a href="#projects" class="mobile-nav-item">Projects</a>
+        <a href="#timeline" class="mobile-nav-item">Timeline</a>
+        <a href="#certifications" class="mobile-nav-item">Certificates</a>
+        <a href="#contact" class="mobile-nav-item">Contact</a>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-content container">
+                <div class="hero-left reveal">
+                    <span class="greeting-badge"><i data-lucide="sparkles"></i> Available for Opportunities</span>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="gradient-text">Anshu Agarwal</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        I build <span class="typewriter" id="typewriter">Full-Stack Applications</span>
+                    </h2>
+                    <p class="hero-description">
+                        Computer Science Engineering student specializing in crafting robust full-stack web applications, AI-integrated solutions, and solving complex algorithmic problems.
+                    </p>
+                    <div class="hero-ctas">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>Explore Projects</span>
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span>Get In Touch</span>
+                        </a>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/anshu-agarwal21/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                        </a>
+                        <a href="http://www.github.com/regalanshu-ux" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                        </a>
+                        <a href="mailto:regalanshu@gmail.com" class="social-icon" aria-label="Email">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                        </a>
+                        <a href="tel:+916209133978" class="social-icon" aria-label="Phone">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-right reveal delay-200">
+                    <div class="avatar-glow-container">
+                        <div class="avatar-glow-bg"></div>
+                        <div class="avatar-card">
+                            <div class="code-editor-header">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                                <span class="editor-title">developer.json</span>
+                            </div>
+                            <div class="code-editor-body">
+                                <pre><code>{
+  <span class="key">"name"</span>: <span class="string">"Anshu Agarwal"</span>,
+  <span class="key">"role"</span>: <span class="string">"Full-Stack & AI Developer"</span>,
+  <span class="key">"education"</span>: <span class="string">"B.Tech CSE"</span>,
+  <span class="key">"college"</span>: <span class="string">"LPU"</span>,
+  <span class="key">"dsaSolved"</span>: <span class="number">50</span>,
+  <span class="key">"skills"</span>: [
+    <span class="string">"React"</span>, <span class="string">"NodeJS"</span>, <span class="string">"MongoDB"</span>,
+    <span class="string">"Python"</span>, <span class="string">"Tailwind"</span>, <span class="string">"Ollama"</span>
+  ]
+}</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-down-hint">
+                <span>Scroll Down</span>
+                <i data-lucide="chevron-down" class="bounce"></i>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section id="stats" class="stats-section">
+            <div class="container grid grid-4">
+                <div class="stat-card reveal">
+                    <div class="stat-icon-wrapper purple"><i data-lucide="code-2"></i></div>
+                    <div class="stat-value">50+</div>
+                    <div class="stat-label">DSA Problems Solved</div>
+                </div>
+                <div class="stat-card reveal delay-100">
+                    <div class="stat-icon-wrapper blue"><i data-lucide="git-branch"></i></div>
+                    <div class="stat-value">2+</div>
+                    <div class="stat-label">Production-Ready Projects</div>
+                </div>
+                <div class="stat-card reveal delay-200">
+                    <div class="stat-icon-wrapper green"><i data-lucide="award"></i></div>
+                    <div class="stat-value">4+</div>
+                    <div class="stat-label">Certifications Earned</div>
+                </div>
+                <div class="stat-card reveal delay-300">
+                    <div class="stat-icon-wrapper yellow"><i data-lucide="cpu"></i></div>
+                    <div class="stat-value">1+</div>
+                    <div class="stat-label">Summer Internships</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section-spacing">
+            <div class="container grid grid-2">
+                <div class="about-left reveal">
+                    <div class="section-badge">About Me</div>
+                    <h2 class="section-title">Passionate Developer and Problem Solver</h2>
+                    <p class="about-text">
+                        I am a Computer Science & Engineering student at Lovely Professional University. I focus on developing full-stack web applications and AI integrated tools, with a strong background in Data Structures and Algorithms.
+                    </p>
+                    <p class="about-text">
+                        My goal is to design applications that look spectacular, offer intuitive user experiences, and run efficiently behind the scenes. I excel in collaborative team spaces, adapt quickly to new tech environments, and enjoy tackling complex logical challenges.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <i data-lucide="check-circle-2"></i>
+                            <span>Strong DSA Foundation</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i data-lucide="check-circle-2"></i>
+                            <span>AI Integration Experience</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i data-lucide="check-circle-2"></i>
+                            <span>Clean, Component-Driven Code</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-right reveal delay-200">
+                    <div class="cv-highlight-box">
+                        <div class="cv-icon"><i data-lucide="file-text"></i></div>
+                        <h3>Get the Complete CV</h3>
+                        <p>Need a copy of my curriculum vitae for your HR team? Get the official version here.</p>
+                        <a href="c:\Users\anshu\Desktop\Updated CV (7 JUNE 26)\MY General CV.pdf" download class="btn btn-primary btn-sm">
+                            <i data-lucide="download"></i>
+                            <span>Download CV</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section-spacing section-bg">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <div class="section-badge mx-auto">Expertise</div>
+                    <h2 class="section-title">Technical Skillset</h2>
+                    <p class="section-subtitle">A breakdown of my technical capabilities and the platforms I build on.</p>
+                </div>
+
+                <!-- Skills Navigation Tabs -->
+                <div class="skills-tabs reveal">
+                    <button class="skill-tab active" data-filter="all">All</button>
+                    <button class="skill-tab" data-filter="languages">Languages</button>
+                    <button class="skill-tab" data-filter="frontend">Frontend</button>
+                    <button class="skill-tab" data-filter="backend">Backend & DB</button>
+                    <button class="skill-tab" data-filter="tools">Tools</button>
+                </div>
+
+                <div class="skills-grid reveal" id="skills-grid">
+                    <!-- Languages -->
+                    <div class="skill-item reveal" data-category="languages">
+                        <div class="skill-header">
+                            <span class="skill-name">C / C++</span>
+                            <span class="skill-level">Advanced</span>
+                        </div>
+                        <div class="skill-progress-bar"><div class="progress" style="width: 85%"></div></div>
+                    </div>
+                    <div class="skill-item reveal" data-category="languages">
+                        <div class="skill-header">
+                            <span class="skill-name">Java</span>
+                            <span class="skill-level">Intermediate</span>
+                        </div>
+                        <div class="skill-progress-bar"><div class="progress" style="width: 70%"></div></div>
+                    </div>
+                    <div class="skill-item reveal" data-category="languages">
+                        <div class="skill-header">
+                            <span class="skill-name">Python</span>
+                            <span class="skill-level">Intermediate</span>
+                        </div>
+                        <div class="skill-progress-bar"><div class="progress" style="width: 75%"></div></div>
+                    </div>
+                    <div class="skill-item reveal" data-category="languages">
+                        <div class="skill-header">
+                            <span class="skill-name">JavaScript & TypeScript</span>
+                            <span class="skill-level">Advanced</span>
+                        </div>
+                        <div class="skill-progress-bar"><div class="progress" style="width: 90%"></div></div>
+                    </div>
+
+                    <!-- Frontend -->
+                    <div class="skill-item reveal" data-category="frontend">
+                        <div class="skill-header">
+                            <span class="skill-name">React.js</span>
+                            <span class="skill-level">Advanced</span>
+                        </div>
+                        <div class="skill-progress-bar"><div class="progress" style="width: 88%"></div></div>
+                    </div>
+                    <div class="skill-item reveal" data-category="frontend">
+                        <div class="skill-header">
+                            <span class="skill-name">Tailwind CSS</span>
+                            <span class="skill-level">Advanced</span>
+                        </div>
+                        <div class="skill-progress-bar"><div class="progress" style="width: 90%"></div></div>
+                    </div>
+                    <div class="skill-item reveal" data-category="frontend">
+                        <div class="skill-header">
+                            <span class="skill-name">HTML5 & CSS3</span>
+                            <span class="skill-level">Advanced</span>
+                        </div>
+                        <div class="skill-progress-bar"><div class="progress" style="width: 95%"></div></div>
+                    </div>
+
+                    <!-- Backend & DB -->
+                    <div class="skill-item reveal" data-category="backend">
+                        <div class="skill-header">
+                            <span class="skill-name">Node.js / Express.js</span>
+                            <span class="skill-level">Advanced</span>
+                        </div>
+                        <div class="skill-progress-bar"><div class="progress" style="width: 85%"></div></div>
+                    </div>
+                    <div class="skill-item reveal" data-category="backend">
+                        <div class="skill-header">
+                            <span class="skill-name">REST APIs</span>
+                            <span class="skill-level">Advanced</span>
+                        </div>
+                        <div class="skill-progress-bar"><div class="progress" style="width: 90%"></div></div>
+                    </div>
+                    <div class="skill-item reveal" data-category="backend">
+                        <div class="skill-header">
+                            <span class="skill-name">MongoDB</span>
+                            <span class="skill-level">Advanced</span>
+                        </div>
+                        <div class="skill-progress-bar"><div class="progress" style="width: 82%"></div></div>
+                    </div>
+                    <div class="skill-item reveal" data-category="backend">
+                        <div class="skill-header">
+                            <span class="skill-name">MySQL & SQLite</span>
+                            <span class="skill-level">Intermediate</span>
+                        </div>
+                        <div class="skill-progress-bar"><div class="progress" style="width: 75%"></div></div>
+                    </div>
+
+                    <!-- Tools -->
+                    <div class="skill-item reveal" data-category="tools">
+                        <div class="skill-header">
+                            <span class="skill-name">Git & GitHub</span>
+                            <span class="skill-level">Advanced</span>
+                        </div>
+                        <div class="skill-progress-bar"><div class="progress" style="width: 85%"></div></div>
+                    </div>
+                    <div class="skill-item reveal" data-category="tools">
+                        <div class="skill-header">
+                            <span class="skill-name">Postman</span>
+                            <span class="skill-level">Advanced</span>
+                        </div>
+                        <div class="skill-progress-bar"><div class="progress" style="width: 80%"></div></div>
+                    </div>
+                    <div class="skill-item reveal" data-category="tools">
+                        <div class="skill-header">
+                            <span class="skill-name">VS Code</span>
+                            <span class="skill-level">Advanced</span>
+                        </div>
+                        <div class="skill-progress-bar"><div class="progress" style="width: 95%"></div></div>
+                    </div>
+                    <div class="skill-item reveal" data-category="tools">
+                        <div class="skill-header">
+                            <span class="skill-name">Excel</span>
+                            <span class="skill-level">Intermediate</span>
+                        </div>
+                        <div class="skill-progress-bar"><div class="progress" style="width: 70%"></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section-spacing">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <div class="section-badge mx-auto">Portfolio</div>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <p class="section-subtitle">Explore some of the full-stack applications and AI products I've engineered.</p>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1: Wartalap -->
+                    <div class="project-card reveal">
+                        <div class="project-header">
+                            <div class="project-tags">
+                                <span class="tag">React.js</span>
+                                <span class="tag">Node.js</span>
+                                <span class="tag">MongoDB</span>
+                                <span class="tag">Zustand</span>
+                                <span class="tag">Socket.io</span>
+                                <span class="tag">Tailwind CSS</span>
+                            </div>
+                            <span class="project-date">May 2026</span>
+                        </div>
+                        <h3 class="project-title">Wartalap - Real-Time Messaging App</h3>
+                        <p class="project-description">
+                            Engineered a full-stack real-time messaging application featuring instant bidirectional chat communication, active user presence tracking, and dynamic socket-driven notifications.
+                        </p>
+                        <div class="project-details">
+                            <details>
+                                <summary>Key Technical Features</summary>
+                                <ul>
+                                    <li>Interactive React.js frontend integrated with Zustand for lightweight state management.</li>
+                                    <li>Custom styling with responsive light/dark themes and sleek navigation popovers for friend lookup.</li>
+                                    <li>Robust Express REST API backend with JWT-based secure cookie authentication.</li>
+                                    <li>Cloudinary-powered profile image hosting and SMTP-driven OTP delivery pipeline for signup validation.</li>
+                                </ul>
+                            </details>
+                        </div>
+                        <div class="project-actions">
+                            <a href="http://www.github.com/regalanshu-ux" target="_blank" rel="noopener noreferrer" class="project-link">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                                <span>Code Base</span>
+                            </a>
+                            <a href="#" class="project-link live-link-demo">
+                                <i data-lucide="external-link"></i>
+                                <span>Live Demo</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: AI-Mind Map Builder -->
+                    <div class="project-card reveal">
+                        <div class="project-header">
+                            <div class="project-tags">
+                                <span class="tag">React.js</span>
+                                <span class="tag">Node.js</span>
+                                <span class="tag">MongoDB</span>
+                                <span class="tag">Ollama LLM</span>
+                                <span class="tag">Tailwind CSS</span>
+                            </div>
+                            <span class="project-date">Feb 2026</span>
+                        </div>
+                        <h3 class="project-title">AI-Mind Map Builder</h3>
+                        <p class="project-description">
+                            Developed a full-stack AI-powered web application that processes natural language prompts to automatically analyze user input and generate structured, hierarchical mind maps.
+                        </p>
+                        <div class="project-details">
+                            <details>
+                                <summary>Key Technical Features</summary>
+                                <ul>
+                                    <li>Integrates with Ollama (open-source LLM framework running locally) to interpret inputs and extract node relationships.</li>
+                                    <li>Dynamic drag-and-drop mind map visualization built in React with an intuitive UI design.</li>
+                                    <li>NodeJS backend handles generation algorithms, persistent DB storage, and authentication.</li>
+                                    <li>Scalable infrastructure with environment-based configuration and API key management layers.</li>
+                                </ul>
+                            </details>
+                        </div>
+                        <div class="project-actions">
+                            <a href="http://www.github.com/regalanshu-ux" target="_blank" rel="noopener noreferrer" class="project-link">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                                <span>Code Base</span>
+                            </a>
+                            <a href="#" class="project-link live-link-demo">
+                                <i data-lucide="external-link"></i>
+                                <span>Live Demo</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline (Internship & Education) -->
+        <section id="timeline" class="timeline-section section-spacing section-bg">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <div class="section-badge mx-auto">Roadmap</div>
+                    <h2 class="section-title">Education & Experience</h2>
+                    <p class="section-subtitle">A chronological record of my academic background and internships.</p>
+                </div>
+
+                <div class="timeline">
+                    <!-- Internship -->
+                    <div class="timeline-item reveal left">
+                        <div class="timeline-dot"><i data-lucide="briefcase"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">July 2025</span>
+                            <h3 class="timeline-title">Summer Internship</h3>
+                            <h4 class="timeline-subtitle">Mastering Data Structures and Algorithms Training</h4>
+                            <p class="timeline-text">
+                                Organized by the Centre for Professional Enhancement, Lovely Professional University. Focused on optimizing computational complexity, custom algorithms, and resolving critical problems.
+                            </p>
+                            <a href="#" class="btn-text open-cert-modal" data-cert="dsa">
+                                <span>View Certificate Details</span>
+                                <i data-lucide="arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Education: College -->
+                    <div class="timeline-item reveal right">
+                        <div class="timeline-dot"><i data-lucide="graduation-cap"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Since August 2023</span>
+                            <h3 class="timeline-title">Bachelor of Technology</h3>
+                            <h4 class="timeline-subtitle">Lovely Professional University, Jalandhar, Punjab</h4>
+                            <p class="timeline-text">
+                                Pursuing Computer Science and Engineering. Currently maintaining a CGPA of <strong>6.8</strong>. Focused on backend architectures, compiler design, algorithms, and web applications.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Education: School 1 -->
+                    <div class="timeline-item reveal left">
+                        <div class="timeline-dot"><i data-lucide="school"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">April 2019 - March 2021</span>
+                            <h3 class="timeline-title">Intermediate (XII)</h3>
+                            <h4 class="timeline-subtitle">St. Karen's High School, Patna, Bihar</h4>
+                            <p class="timeline-text">
+                                Completed higher secondary education with a major in Science. Secured an aggregate percentage of <strong>84%</strong>.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Education: School 2 -->
+                    <div class="timeline-item reveal right">
+                        <div class="timeline-dot"><i data-lucide="award"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">April 2018 - March 2019</span>
+                            <h3 class="timeline-title">Matriculation (X)</h3>
+                            <h4 class="timeline-subtitle">St. Paul's High School, Patna, Bihar</h4>
+                            <p class="timeline-text">
+                                Completed primary matriculation studies. Secured an aggregate percentage of <strong>86%</strong>.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications & Achievements -->
+        <section id="certifications" class="certifications section-spacing">
+            <div class="container grid grid-2">
+                <!-- Certifications -->
+                <div class="reveal">
+                    <div class="section-badge">Certifications</div>
+                    <h2 class="section-title">Credentials</h2>
+                    <p class="section-desc mb-3">Independent courses and verified credentials I've earned over my academic journey.</p>
+                    <div class="cert-list">
+                        <div class="cert-card open-cert-modal" data-cert="genai">
+                            <div class="cert-icon"><i data-lucide="shield-check"></i></div>
+                            <div class="cert-info">
+                                <h4>Mastering Generative AI and AI Tools</h4>
+                                <p>Udemy • Sept 2025</p>
+                            </div>
+                            <i data-lucide="chevron-right" class="arrow"></i>
+                        </div>
+                        <div class="cert-card open-cert-modal" data-cert="genaiapps">
+                            <div class="cert-icon"><i data-lucide="shield-check"></i></div>
+                            <div class="cert-info">
+                                <h4>Build Generative AI App Tools</h4>
+                                <p>Infosys Springboard • Sept 2025</p>
+                            </div>
+                            <i data-lucide="chevron-right" class="arrow"></i>
+                        </div>
+                        <div class="cert-card open-cert-modal" data-cert="prompteng">
+                            <div class="cert-icon"><i data-lucide="shield-check"></i></div>
+                            <div class="cert-info">
+                                <h4>ChatGPT-4 Prompt Engineering</h4>
+                                <p>Infosys Springboard • Sept 2025</p>
+                            </div>
+                            <i data-lucide="chevron-right" class="arrow"></i>
+                        </div>
+                        <div class="cert-card open-cert-modal" data-cert="oop">
+                            <div class="cert-icon"><i data-lucide="shield-check"></i></div>
+                            <div class="cert-info">
+                                <h4>Object Oriented Programming (OOP)</h4>
+                                <p>iamneo platform by LPU • Dec 2024</p>
+                            </div>
+                            <i data-lucide="chevron-right" class="arrow"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Achievements -->
+                <div class="reveal delay-200">
+                    <div class="section-badge">Achievements</div>
+                    <h2 class="section-title">Accomplishments</h2>
+                    <p class="section-desc mb-3">Selected highlights of my problem solving and developer contributions.</p>
+                    <div class="achievements-container">
+                        <div class="achievement-card">
+                            <div class="badge-accent red">DSA</div>
+                            <div class="achievement-details">
+                                <h3>50+ DSA Problems Solved</h3>
+                                <p>Successfully completed 50+ complex coding problems across online judges like GeeksforGeeks, LeetCode, and HackerRank.</p>
+                            </div>
+                        </div>
+                        <div class="achievement-card">
+                            <div class="badge-accent violet">DEV</div>
+                            <div class="achievement-details">
+                                <h3>Built & Deployed Full-Stack Projects</h3>
+                                <p>Constructed interactive web systems utilizing modern tech stacks (MERN) and custom locally-run Large Language Model components.</p>
+                            </div>
+                        </div>
+                        <div class="achievement-card">
+                            <div class="badge-accent cyan">TEAM</div>
+                            <div class="achievement-details">
+                                <h3>Hackathons & Tech Workshops</h3>
+                                <p>Actively engaged in multiple university hackathons and engineering events held within Lovely Professional University campus.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section-spacing section-bg">
+            <div class="container">
+                <div class="section-header text-center reveal">
+                    <div class="section-badge mx-auto">Get in Touch</div>
+                    <h2 class="section-title">Let's Connect</h2>
+                    <p class="section-subtitle">Have a project or opportunity? Send a message and let's collaborate.</p>
+                </div>
+
+                <div class="contact-box reveal">
+                    <div class="contact-info">
+                        <h3>Contact Information</h3>
+                        <p>Feel free to reach out directly through the contacts listed below.</p>
+                        
+                        <div class="contact-methods">
+                            <div class="method-item">
+                                <div class="icon"><i data-lucide="mail"></i></div>
+                                <div>
+                                    <div class="label">Email Me</div>
+                                    <a href="mailto:regalanshu@gmail.com" class="val">regalanshu@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="method-item">
+                                <div class="icon"><i data-lucide="phone"></i></div>
+                                <div>
+                                    <div class="label">Call Me</div>
+                                    <a href="tel:+916209133978" class="val">+91-6209133978</a>
+                                </div>
+                            </div>
+                            <div class="method-item">
+                                <div class="icon"><i data-lucide="map-pin"></i></div>
+                                <div>
+                                    <div class="label">Location</div>
+                                    <span class="val">LPU Campus, Punjab / Patna, Bihar</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" required placeholder="john@example.com">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required placeholder="Collaboration Idea">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" required rows="5" placeholder="Let's build something..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full" id="form-submit-btn">
+                            <span>Send Message</span>
+                            <i data-lucide="send"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Anshu Agarwal. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="https://www.linkedin.com/in/anshu-agarwal21/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="http://www.github.com/regalanshu-ux" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Universal Certification Modal -->
+    <div class="modal" id="cert-modal" aria-hidden="true">
+        <div class="modal-overlay" id="modal-overlay"></div>
+        <div class="modal-container">
+            <button class="modal-close" id="modal-close" aria-label="Close Modal">
+                <i data-lucide="x"></i>
+            </button>
+            <div class="modal-content" id="modal-details">
+                <!-- Injected via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div class="toast" id="toast">
+        <div class="toast-content">
+            <i data-lucide="check-circle" class="toast-icon"></i>
+            <span class="toast-message" id="toast-message">Form submitted successfully!</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
